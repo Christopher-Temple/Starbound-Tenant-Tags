@@ -1,0 +1,7 @@
+{
+  "input" : [
+    { "item" : "money", "count" : 1 }
+  ],
+  "output" : { "item" : "tt_hazmat_tag", "count" : 1 },
+  "groups" : [ "tenant_tag_station" ]
+}

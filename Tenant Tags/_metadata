@@ -1,0 +1,7 @@
+{
+  "author" : "ProjectMayhem",
+  "description" : "Let's you select tenant tags for objects",
+  "friendlyName" : "Selectable Tenant Tags",
+  "name" : "Selectable Tenant Tags",
+  "version" : "1"
+}

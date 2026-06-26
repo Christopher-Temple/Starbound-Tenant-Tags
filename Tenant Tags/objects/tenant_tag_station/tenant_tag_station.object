@@ -1,0 +1,26 @@
+{
+  "objectName" : "tt_tenant_tag_station",
+  "colonyTags" : [],
+  "printable" : false,
+  "price" : 30,
+  "rarity" : "Uncommon",
+  "interactAction" : "OpenCraftingInterface",
+  "interactData" : {
+    "config" : "/interface/windowconfig/tentant_tag_station.config",
+    "filter" : [ "tenant_tag_station" ]
+  },
+  "description" : "Buy tenant tags to spawn the tenants you want.",
+  "shortdescription" : "^orange;Tenant Tag Station^white;",
+  "race" : "generic",
+  "category" : "crafting",
+  
+  "inventoryIcon" : "icon.png",
+  "orientations" : [
+    {
+      "dualImage" : "tenant_tag_station.png",
+      "imagePosition" : [0, 0],
+      "spaceScan" : 0.1,
+      "anchors" : [ "background" ]
+    }
+  ]
+}
